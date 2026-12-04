@@ -10,6 +10,8 @@ Claude Code knows three.js from its training data, which mixes many releases. A 
 
 ## Installation
 
+Installing as a plugin in another agent harness (Codex, Copilot CLI, Gemini CLI, Cursor and more)? See [docs/install/](docs/install/).
+
 With the [skills](https://skills.sh) CLI:
 
 ```bash
