@@ -1,0 +1,30 @@
+{
+  "name": "threejs-plugin",
+  "version": "1.0.0",
+  "description": "Verified three.js r186 skills: scene setup, geometry, materials, lighting, textures, animation, loaders, shaders, post-processing, interaction, performance, React Three Fiber and glTF asset pipeline.",
+  "keywords": [
+    "opencode-plugin",
+    "opencode",
+    "skills",
+    "threejs"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "felipefpx",
+    "url": "https://github.com/felipefpx"
+  },
+  "homepage": "https://github.com/felipefpx/threejs-plugin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felipefpx/threejs-plugin.git"
+  },
+  "main": "./.opencode/plugins/threejs.mjs",
+  "exports": {
+    ".": "./.opencode/plugins/threejs.mjs"
+  },
+  "files": [
+    "skills/",
+    ".opencode/",
+    "LICENSE"
+  ]
+}
