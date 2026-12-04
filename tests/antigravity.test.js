@@ -1,0 +1,10 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const path = require('path');
+const { root, readJson } = require('./helpers');
+
+test('plugin.json is named threejs and points at the shared skills folder', () => {
+  const manifest = readJson('plugin.json');
+  assert.equal(manifest.name, 'threejs');
+  assert.equal(path.resolve(root, manifest.skills), path.join(root, 'skills'));
+});
