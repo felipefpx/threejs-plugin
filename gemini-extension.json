@@ -1,0 +1,5 @@
+{
+  "name": "threejs",
+  "version": "1.0.0",
+  "description": "Verified three.js r186 skills: scene setup, geometry, materials, lighting, textures, animation, loaders, shaders, post-processing, interaction, performance, React Three Fiber and glTF asset pipeline."
+}
