@@ -1,0 +1,18 @@
+name: threejs
+version: 1.0.0
+description: Verified three.js r186 skills: scene setup, geometry, materials, lighting, textures, animation, loaders, shaders, post-processing, interaction, performance, React Three Fiber and glTF asset pipeline.
+author: felipefpx
+provides_skills:
+  - threejs-animation
+  - threejs-asset-pipeline
+  - threejs-fundamentals
+  - threejs-geometry
+  - threejs-interaction
+  - threejs-lighting
+  - threejs-loaders
+  - threejs-materials
+  - threejs-performance
+  - threejs-postprocessing
+  - threejs-react-three-fiber
+  - threejs-shaders
+  - threejs-textures
