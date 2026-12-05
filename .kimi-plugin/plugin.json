@@ -1,0 +1,15 @@
+{
+  "name": "threejs",
+  "description": "Verified three.js r186 skills: scene setup, geometry, materials, lighting, textures, animation, loaders, shaders, post-processing, interaction, performance, React Three Fiber and glTF asset pipeline.",
+  "author": {
+    "name": "felipefpx",
+    "url": "https://github.com/felipefpx"
+  },
+  "homepage": "https://github.com/felipefpx/threejs-plugin",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Three.js",
+    "shortDescription": "Verified three.js r186 skills"
+  },
+  "skills": "./skills/"
+}
