@@ -5,6 +5,8 @@
   "keywords": [
     "pi-package",
     "pi",
+    "opencode-plugin",
+    "opencode",
     "skills",
     "threejs"
   ],
@@ -20,11 +22,16 @@
   },
   "files": [
     "skills/",
+    ".opencode/",
     "LICENSE"
   ],
   "pi": {
     "skills": [
       "./skills"
     ]
+  },
+  "main": "./.opencode/plugins/threejs.mjs",
+  "exports": {
+    ".": "./.opencode/plugins/threejs.mjs"
   }
 }
